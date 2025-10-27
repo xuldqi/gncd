@@ -1,0 +1,386 @@
+[
+  {
+    "id": "1",
+    "name": "心理学",
+    "description": "心理学相关概念和理论",
+    "icon": "🧠",
+    "sortOrder": 1,
+    "conceptCount": 131
+  },
+  {
+    "id": "2",
+    "name": "哲学",
+    "description": "哲学思想和概念",
+    "icon": "🤔",
+    "sortOrder": 2,
+    "conceptCount": 28
+  },
+  {
+    "id": "3",
+    "name": "经济学",
+    "description": "经济学原理和概念",
+    "icon": "💰",
+    "sortOrder": 3,
+    "conceptCount": 116
+  },
+  {
+    "id": "4",
+    "name": "管理学",
+    "description": "管理理论和方法",
+    "icon": "📊",
+    "sortOrder": 4,
+    "conceptCount": 110
+  },
+  {
+    "id": "5",
+    "name": "科学",
+    "description": "自然科学概念",
+    "icon": "🔬",
+    "sortOrder": 5,
+    "conceptCount": 35
+  },
+  {
+    "id": "6",
+    "name": "社会学",
+    "description": "社会现象和理论",
+    "icon": "👥",
+    "sortOrder": 6,
+    "conceptCount": 34
+  },
+  {
+    "id": "7",
+    "name": "认知科学",
+    "description": "认知和思维相关",
+    "icon": "💭",
+    "sortOrder": 7,
+    "conceptCount": 22
+  },
+  {
+    "id": "8",
+    "name": "行为学",
+    "description": "行为模式和理论",
+    "icon": "🎯",
+    "sortOrder": 8,
+    "conceptCount": 2
+  },
+  {
+    "id": "26",
+    "name": "计算机科学",
+    "description": "计算机科学理论和概念",
+    "icon": "💻",
+    "sortOrder": 26,
+    "conceptCount": 25
+  },
+  {
+    "id": "27",
+    "name": "物理学",
+    "description": "物理学原理和理论",
+    "icon": "⚛️",
+    "sortOrder": 27,
+    "conceptCount": 23
+  },
+  {
+    "id": "28",
+    "name": "生物学",
+    "description": "生物学理论和概念",
+    "icon": "🧬",
+    "sortOrder": 28,
+    "conceptCount": 1
+  },
+  {
+    "id": "29",
+    "name": "相对论物理",
+    "description": "相对论和时空理论",
+    "icon": "🌌",
+    "sortOrder": 29,
+    "conceptCount": 3
+  },
+  {
+    "id": "30",
+    "name": "分子生物学",
+    "description": "分子层面的生物学",
+    "icon": "🔬",
+    "sortOrder": 30,
+    "conceptCount": 1
+  },
+  {
+    "id": "31",
+    "name": "数学逻辑",
+    "description": "数学逻辑和基础理论",
+    "icon": "🔢",
+    "sortOrder": 31,
+    "conceptCount": 2
+  },
+  {
+    "id": "32",
+    "name": "化学",
+    "description": "化学原理和元素理论",
+    "icon": "⚗️",
+    "sortOrder": 32,
+    "conceptCount": 6
+  },
+  {
+    "id": "33",
+    "name": "地质学",
+    "description": "地球科学和地质理论",
+    "icon": "🌍",
+    "sortOrder": 33,
+    "conceptCount": 1
+  },
+  {
+    "id": "34",
+    "name": "宇宙学",
+    "description": "宇宙起源和演化理论",
+    "icon": "🌠",
+    "sortOrder": 34,
+    "conceptCount": 1
+  },
+  {
+    "id": "35",
+    "name": "细胞生物学",
+    "description": "细胞结构和功能理论",
+    "icon": "🦠",
+    "sortOrder": 35,
+    "conceptCount": 1
+  },
+  {
+    "id": "36",
+    "name": "文学理论",
+    "description": "文学批评、文本分析和文学研究的理论方法",
+    "icon": "📚",
+    "conceptCount": 1,
+    "sortOrder": 36
+  },
+  {
+    "id": "37",
+    "name": "艺术史",
+    "description": "艺术发展历程、风格演变和美学理论",
+    "icon": "🎨",
+    "conceptCount": 1,
+    "sortOrder": 37
+  },
+  {
+    "id": "38",
+    "name": "史学",
+    "description": "历史研究方法、史学理论和史学认识",
+    "icon": "📜",
+    "conceptCount": 1,
+    "sortOrder": 38
+  },
+  {
+    "id": "39",
+    "name": "语言学",
+    "description": "语言结构、功能和发展规律的科学研究",
+    "icon": "🗣️",
+    "conceptCount": 1,
+    "sortOrder": 39
+  },
+  {
+    "id": "40",
+    "name": "音乐理论",
+    "description": "音乐结构、和声、节奏和表现手法的理论",
+    "icon": "🎵",
+    "conceptCount": 1,
+    "sortOrder": 40
+  },
+  {
+    "id": "41",
+    "name": "法学",
+    "description": "法律理论、法治原则和司法制度研究",
+    "icon": "⚖️",
+    "conceptCount": 1,
+    "sortOrder": 41
+  },
+  {
+    "id": "42",
+    "name": "政治学",
+    "description": "政治制度、政治行为和政治理论研究",
+    "icon": "🏛️",
+    "conceptCount": 1,
+    "sortOrder": 42
+  },
+  {
+    "id": "43",
+    "name": "国际关系",
+    "description": "国家间关系、国际体系和全球治理研究",
+    "icon": "🌍",
+    "conceptCount": 1,
+    "sortOrder": 43
+  },
+  {
+    "id": "44",
+    "name": "公共管理",
+    "description": "政府治理、公共政策和行政管理研究",
+    "icon": "🏢",
+    "conceptCount": 1,
+    "sortOrder": 44
+  },
+  {
+    "id": "45",
+    "name": "政治经济学",
+    "description": "政治与经济相互关系的跨学科研究",
+    "icon": "💼",
+    "conceptCount": 1,
+    "sortOrder": 45
+  },
+  {
+    "id": "46",
+    "name": "环境科学",
+    "description": "研究环境问题和可持续发展的科学",
+    "icon": "🌍",
+    "conceptCount": 1,
+    "sortOrder": 46
+  },
+  {
+    "id": "47",
+    "name": "医学",
+    "description": "研究疾病诊断、治疗和预防的科学",
+    "icon": "⚕️",
+    "conceptCount": 2,
+    "sortOrder": 47
+  },
+  {
+    "id": "48",
+    "name": "工程学",
+    "description": "应用科学原理解决实际问题的学科",
+    "icon": "⚙️",
+    "conceptCount": 3,
+    "sortOrder": 48
+  },
+  {
+    "id": "49",
+    "name": "人机交互",
+    "description": "研究人与计算机交互的学科",
+    "icon": "🖥️",
+    "conceptCount": 1,
+    "sortOrder": 49
+  },
+  {
+    "id": "50",
+    "name": "生物医学工程",
+    "description": "工程技术在生物医学中的应用",
+    "icon": "🔬",
+    "conceptCount": 1,
+    "sortOrder": 50
+  },
+  {
+    "id": "51",
+    "name": "数学分析",
+    "description": "研究函数、极限、微积分的数学分支",
+    "icon": "📐",
+    "conceptCount": 1,
+    "sortOrder": 51
+  },
+  {
+    "id": "52",
+    "name": "概率统计",
+    "description": "研究随机现象和数据分析的数学分支",
+    "icon": "📊",
+    "conceptCount": 38,
+    "sortOrder": 52
+  },
+  {
+    "id": "53",
+    "name": "热力学",
+    "description": "研究热现象和能量转换的物理学分支",
+    "icon": "🔥",
+    "conceptCount": 8,
+    "sortOrder": 53
+  },
+  {
+    "id": "54",
+    "name": "量子物理",
+    "description": "研究微观粒子行为的物理学分支",
+    "icon": "⚛️",
+    "conceptCount": 5,
+    "sortOrder": 54
+  },
+  {
+    "id": "55",
+    "name": "电磁学",
+    "description": "研究电磁现象的物理学分支",
+    "icon": "⚡",
+    "conceptCount": 6,
+    "sortOrder": 55
+  },
+  {
+    "id": "56",
+    "name": "化学",
+    "description": "研究物质组成、结构、性质和变化规律的科学",
+    "icon": "⚗️",
+    "conceptCount": 1,
+    "sortOrder": 56
+  },
+  {
+    "id": "57",
+    "name": "进化生物学",
+    "description": "研究生物进化机制和过程的学科",
+    "icon": "🧬",
+    "conceptCount": 1,
+    "sortOrder": 57
+  },
+  {
+    "id": "58",
+    "name": "地质学",
+    "description": "研究地球的物质组成、内部构造、外部特征和演化历史的科学",
+    "icon": "🌍",
+    "conceptCount": 0,
+    "sortOrder": 58
+  },
+  {
+    "id": "59",
+    "name": "生态学",
+    "description": "研究生物与环境相互关系的科学",
+    "icon": "🌿",
+    "conceptCount": 1,
+    "sortOrder": 59
+  },
+  {
+    "id": "60",
+    "name": "分子生物学",
+    "description": "从分子水平研究生命现象的学科",
+    "icon": "🧪",
+    "conceptCount": 1,
+    "sortOrder": 60
+  },
+  {
+    "id": "61",
+    "name": "数学",
+    "description": "研究数量、结构、变化和空间等概念的学科",
+    "icon": "📐",
+    "conceptCount": 34,
+    "sortOrder": 61
+  },
+  {
+    "id": "62",
+    "name": "经典物理",
+    "description": "研究宏观物体运动规律的物理学分支",
+    "icon": "🍎",
+    "conceptCount": 4,
+    "sortOrder": 62
+  },
+  {
+    "id": "63",
+    "name": "理论物理",
+    "description": "用数学方法研究物理现象本质的学科",
+    "icon": "⚛️",
+    "conceptCount": 3,
+    "sortOrder": 63
+  },
+  {
+    "id": "64",
+    "name": "天体物理",
+    "description": "研究宇宙中天体和宇宙整体的物理学",
+    "icon": "🌌",
+    "conceptCount": 4,
+    "sortOrder": 64
+  },
+  {
+    "id": "65",
+    "name": "人工智能",
+    "description": "研究智能机器的理论、方法、技术及应用系统",
+    "icon": "🤖",
+    "conceptCount": 25,
+    "sortOrder": 65
+  }
+]
